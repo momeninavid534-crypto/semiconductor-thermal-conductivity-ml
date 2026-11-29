@@ -19,7 +19,8 @@ The current MatTen pilot selects up to 30 materials per crystal system and uses 
 
 ## Preliminary results
 
-The latest reported run used 1,497 samples and 64 selected input features. Five-fold cross-validation gave an R² of 0.762 for Extra Trees and 0.732 for Random Forest on log conductivity; 73.9% of Extra Trees predictions were within a factor of two of their reference values. GroupKFold by label source gave R² = 0.431. Some high-conductivity materials had large errors.
+The latest reported run used 1,497 samples and 64 selected input features. Five-fold cross-validation gave an R² of 0.762 for Extra Trees and 0.732 for Random Forest on log conductivity; 73.9% of Extra Trees predictions were within a factor of two of their reference values. The evaluation methodology is being refined. Potential data leakage and overlap between training and test sets are currently under investigation.
+. Some high-conductivity materials had large errors.
 
 Feature selection and imputation in the current script are performed before cross-validation, which can make evaluation optimistic. More rigorous evaluation with preprocessing inside each training fold is future work. The MatTen predictions have not been independently validated for the complete dataset.
 
