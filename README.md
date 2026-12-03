@@ -46,5 +46,7 @@ python k_ml_integrated.py
 - Compare MatTen tensors with independent reference calculations and expand coverage subject to available resources.
 - Develop and test descriptors for materials containing impurities.
 - Record full citations, data provenance, and redistribution permissions before public release.
+- - Explore phonon calculations using Phonopy and Phono3py to develop new features and review the current set of descriptors. These calculations are in progress and have not yet been evaluated in the model.
+
 
 The embedded dataset and generated results still require a provenance and redistribution review. This folder is a local draft, not yet a publication-ready release.
