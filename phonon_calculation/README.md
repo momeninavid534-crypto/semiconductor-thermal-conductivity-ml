@@ -6,7 +6,15 @@ We first relaxed each crystal using ASE and the MACE OMAT model. Phonopy then di
 
 ## Running the calculation
 
-Optional companion to [k_ml_integrated.py](../k_ml_integrated.py). Runs independently; no changes to the main model or automatic retraining. Use Python 3.12. From the repository root:
+**Run the two scripts separately.** Running [k_ml_integrated.py](../k_ml_integrated.py) does not start the phonon calculations. Use Python 3.12 and run both steps from the repository root.
+
+**Step 1.** Run the main project to generate the descriptor CSV. Skip this step if you already have the CSV.
+
+```sh
+python k_ml_integrated.py
+```
+
+**Step 2.** Prepare the inputs listed below, then run the phonon calculation separately. Adjust the CSV path if needed. This step adds features to a new CSV and does not retrain the main model.
 
 ```sh
 python -m pip install -r phonon_calculation/requirements.txt
